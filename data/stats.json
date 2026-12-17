@@ -1,0 +1,37 @@
+{
+  "generator_version": "1.0",
+  "pillow": "12.0.0",
+  "python": "3.13.9",
+  "splits": {
+    "calibration": {
+      "negative": 210,
+      "pairs": 360,
+      "positive": 150
+    },
+    "intervention": {
+      "negative": 270,
+      "pairs": 480,
+      "positive": 210
+    },
+    "test_id": {
+      "negative": 210,
+      "pairs": 360,
+      "positive": 150
+    },
+    "test_ood": {
+      "negative": 400,
+      "pairs": 800,
+      "positive": 400
+    },
+    "train": {
+      "negative": 980,
+      "pairs": 1680,
+      "positive": 700
+    },
+    "val": {
+      "negative": 210,
+      "pairs": 360,
+      "positive": 150
+    }
+  }
+}

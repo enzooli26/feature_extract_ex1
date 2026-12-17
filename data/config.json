@@ -1,0 +1,18 @@
+{
+  "held_out": [
+    "0000",
+    "0101",
+    "1011",
+    "1110"
+  ],
+  "image_size": 64,
+  "per_combination": {
+    "calibration": 30,
+    "intervention": 30,
+    "test_id": 30,
+    "test_ood": 200,
+    "train": 140,
+    "val": 30
+  },
+  "seed": 20261217
+}
